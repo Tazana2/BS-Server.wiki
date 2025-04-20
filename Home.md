@@ -1,5 +1,5 @@
 ## Content
-📋 [[Server Documentation]]
+📋 [[BSProtocol Documentation]]
 
 ---
 ## 📁 Project Structure
