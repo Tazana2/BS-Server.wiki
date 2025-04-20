@@ -121,33 +121,6 @@ The function parse_message() interprets a received message and transforms it bac
 
 ## Command table
 
-### Communication Flow
-
-This is the normal communication flow within the server using the protocol, illustrated through a sequence diagram. This diagram visualizes the interactions step-by-step and does not contemplate error scenarios, which are discussed in the next section.
-
-1. Sequence Diagram
-
-![Diagrama de secuencia](https://github.com/user-attachments/assets/454b0783-6cfd-45e2-904e-14b749a58b3f)
-
-In the sequence diagram you can see how communication works between two users who want to play a game. Key events such as user login (LOGIN), invitation sending (INVITE_SEND), game start (GAME_START), and attack exchanges (ATTACK / ATTACK_RESULT) are represented. This diagram provides a clear visualization of the order of actions and how turn-taking is managed between players through the server.
-
-2. State Diagram
-![Diagrama de estados](https://github.com/user-attachments/assets/5665c803-842b-42a4-9005-f78a72038dbd)
-
-This state diagram shows the different states a player goes through while interacting with the protocol, from connecting to the server to completing a game. States include Disconnected, Connected, Waiting for Invitation, In Game, and Game Over. Transitions between states are triggered by specific protocol events such as receiving an invitation or ending a match. This model helps to understand the logical flow of the game and how the protocol governs each user’s behavior.
-
-3. Component Diagram
-
-![Diagrama de componentes](https://github.com/user-attachments/assets/718759ef-ef31-43f0-93c5-362e2f211578)
-
-It includes the main components of both the client and the server, such as networking, models, logic and utilities. Dependencies between components are indicated via connectors, showing how they interact internally to interpret and handle protocol messages. This diagram facilitates the understanding of the system's architecture and the relationships between its modules.
-
-### Error handling
-
-The following sequence diagram illustrates how the protocol handles situations where a message does not reach the client or arrives corrupted. In such cases, the client maintains an internal timer to wait for the expected message. If the response does not arrive within the expected time frame, the client automatically resends the request to ensure proper communication. This mechanism applies to all types of messages—whether from server to client or client to server—since it is the client who is responsible for waiting and verifying responses.
-
-![Diagrama de secuencia(1)](https://github.com/user-attachments/assets/c2a4586f-b630-4841-a39a-1a2e9235f585)
-
 ### Conclusions
 
 The development of the BSProtocol demonstrated the importance of well-defined communication structures in the implementation of multiplayer systems, even in a context as constrained as an academic project. By establishing a clear message format, structured sequences, and defined roles for both client and server, it was possible to simulate an entire Battleship game purely through textual exchanges.
