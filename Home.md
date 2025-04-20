@@ -1,6 +1,6 @@
 ## 📝 Content
 - [Protocol Documentation](https://github.com/Tazana2/BS-Server/wiki/BSProtocol-Documentation)
-- [Server Documentation](https://github.com/Tazana2/BS-Server/wiki/BSProtocol-Documentation)
+- [Server Documentation](https://github.com/Tazana2/BS-Server/wiki/Server-Documentation)
 - [Project Structure](#-project-structure)
 
 ---
