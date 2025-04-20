@@ -14,8 +14,6 @@ EAFIT University
 
 Medellín 2025
 
-Content table
-
 ## Introduction
 
 This document aims to provide a detailed description of the BSProtocol (BattleShip Protocol), a communication protocol specifically designed for the development of the classic Battleship game in the context of a university project. This protocol establishes the rules and structures necessary to enable interaction between two players through structured, concurrent, orderly, and understandable communication at both ends.
