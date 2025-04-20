@@ -166,3 +166,11 @@ The following sequence diagram illustrates how the protocol handles situations w
 ![Diagrama de secuencia(1)](https://github.com/user-attachments/assets/c2a4586f-b630-4841-a39a-1a2e9235f585)
 
 ### Conclusions
+
+The development of the BSProtocol demonstrated the importance of well-defined communication structures in the implementation of multiplayer systems, even in a context as constrained as an academic project. By establishing a clear message format, structured sequences, and defined roles for both client and server, it was possible to simulate an entire Battleship game purely through textual exchanges.
+
+Throughout the protocol's design, we applied fundamental principles of software engineering, network communication, and state management, which allowed us to build a reliable and understandable protocol that ensures orderly interaction between two players. The integration of serialization, error handling, and game state management further contributed to the robustness and fluidity of the system.
+
+In addition, the creation of visual support such as sequence diagrams, state diagrams, and component diagrams allowed us to better understand and validate the logic behind the interactions and transitions, improving maintainability and future scalability.
+
+Finally, this project reinforced the value of planning and protocol design before implementation, especially in distributed systems where miscommunication can easily lead to desynchronization or failure. The BSProtocol serves as a strong foundation for educational games and may be expanded in future iterations with additional features like data persistence, multi-user support, or security layers.
