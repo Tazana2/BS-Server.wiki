@@ -36,6 +36,6 @@ This will create the `server` executable.
 ./server <ip> <port> <path_to_log_file>
 ```
 
-The server will start listening for connections on the IP and port and will write all the server actions in the log file.
+The server will start listening for connections on the IP and port and will describe all the server actions in the log file.
 
 ---
