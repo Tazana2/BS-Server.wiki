@@ -134,7 +134,7 @@ In the sequence diagram you can see how communication works between two users wh
 #### State Diagram
 ![Diagrama de estados](https://github.com/user-attachments/assets/5665c803-842b-42a4-9005-f78a72038dbd)
 
-This state diagram shows the different states a player goes through while interacting with the protocol, from connecting to the server to completing a game. States include Disconnected, Connected, Waiting for Invitation, In Game, and Game Over. Transitions between states are triggered by specific protocol events such as receiving an invitation or ending a match. This model helps to understand the logical flow of the game and how the protocol governs each user’s behavior.
+This state diagram shows the different states a player goes through while interacting with the protocol (although the server does not have a record of these states, this is just for explaining the process), from connecting to the server to completing a game. States include Disconnected, Connected, Waiting for Invitation, In Game, and Game Over. Transitions between states are triggered by specific protocol events such as receiving an invitation or ending a match. This model helps to understand the logical flow of the game and how the protocol governs each user’s behavior.
 
 #### Component Diagram
 
