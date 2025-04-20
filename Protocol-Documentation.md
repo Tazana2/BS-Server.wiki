@@ -121,6 +121,30 @@ The function parse_message() interprets a received message and transforms it bac
 
 ## Command table
 
+| Message Type         | Description                                                | Direction           |
+|----------------------|------------------------------------------------------------|---------------------|
+| **Session Messages** |                                                            |                     |
+| `MSG_LOGIN`          | User login request                                         | Client → Server     |
+| `MSG_LOGOUT`         | User logout request                                        | Client → Server     |
+| `MSG_USER_LIST`      | Request list of connected users                            | Client → Server     |
+| **Invitation Messages** |                                                         |                     |
+| `MSG_INVITE_SEND`    | Send game invitation to another user                       | Client → Server     |
+| `MSG_INVITE_RECEIVE` | Notify user they’ve received an invitation                 | Server → Client     |
+| `MSG_INVITE_REPLY`   | Accept or reject invitation                                | Client → Server     |
+| `MSG_INVITE_RESULT`  | Notify sender of invitation result                         | Server → Client     |
+| **Gameplay Messages**|                                                            |                     |
+| `MSG_GAME_START`     | Begin the game session                                     | Server → Clients    |
+| `MSG_PLACE_SHIPS`    | Place ships automatically                                  | Client → Server     |
+| `MSG_ATTACK`         | Send attack coordinates                                    | Client → Server     |
+| `MSG_ATTACK_RESULT`  | Return result of attack (hit, miss, sink)                  | Server → Clients    |
+| `MSG_TURN`           | Notify player it’s their turn                              | Server → Clients    |
+| `MSG_SURRENDER`      | Player surrenders the game                                 | Client → Server     |
+| `MSG_GAME_OVER`      | Notify game has ended and declare winner                   | Server → Clients    |
+| **Status & Control** |                                                            |                     |
+| `MSG_OK`             | Operation was successful                                   | Server → Client     |
+| `MSG_ERROR`          | Operation failed or invalid request                        | Server → Client     |
+| `MSG_UNKNOWN`        | Unrecognized command received                              | Server → Client     |
+
 ### Conclusions
 
 The development of the BSProtocol demonstrated the importance of well-defined communication structures in the implementation of multiplayer systems, even in a context as constrained as an academic project. By establishing a clear message format, structured sequences, and defined roles for both client and server, it was possible to simulate an entire Battleship game purely through textual exchanges.
