@@ -23,7 +23,6 @@ The protocol covers the following aspects:
 7. Security against possible message tampering.
 8. Game termination: Covers the orderly closure of the session and the confirmation of results.
 9. Error handling through acknowledgment messages.
-
 10. Logout when the user chooses to exit.
 
 The protocol does not include features such as:
@@ -34,7 +33,7 @@ The protocol does not include features such as:
 
 The BSProtocol is intended for use in an educational context, and although its structure allows for scalability and modifications, its current implementation is aimed at academic projects with the purpose of learning and demonstrating fundamental concepts of system-to-system communication.
 
-## System requierements
+## System requirements
 
 ### Programming Language Used
 
@@ -52,7 +51,7 @@ The protocol uses the following standard C libraries:
 
 ### Compatible Operating Systems
 
-The protocol has been developed and tested exclusively on Linux operating systems. Its functionality on other environments such as Windows or macOS is not guaranteed, although its portable nature and use of standard libraries may allow adaptations with minimal modifications.
+The protocol has been developed and tested exclusively on `Linux` operating systems. Its functionality on other environments such as Windows or macOS is not guaranteed, although its portable nature and use of standard libraries may allow adaptations with minimal modifications.
 
 ## Protocol specifications
 
