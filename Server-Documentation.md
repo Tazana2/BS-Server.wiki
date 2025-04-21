@@ -1,6 +1,6 @@
 ## Introduction
 
-This document provides a comprehensive overview of the Battleship Server component developed in C, designed to manage multiplayer Battleship matches through a custom protocol known as [BSProtocol](https://github.com/Tazana2/BS-Server/wiki/BSProtocol-Documentation). This server is responsible for handling player connections, coordinating game sessions, and enforcing the rules and communication structure defined by the protocol.
+This document provides a comprehensive overview of the Battleship Server component developed in C, designed to manage multiplayer Battleship matches through a custom protocol known as [BSProtocol](https://github.com/Tazana2/BS-Server/wiki/Protocol-Documentation). This server is responsible for handling player connections, coordinating game sessions, and enforcing the rules and communication structure defined by the protocol.
 
 The Battleship Server was developed as part of a university project, where reliability, modularity, and clarity were key goals. The implementation follows structured programming practices and separates responsibilities into different components for networking, user management, game logic, and protocol interpretation. This modular approach simplifies maintenance and promotes code reuse.
 
